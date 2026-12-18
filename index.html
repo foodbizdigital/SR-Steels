@@ -35,13 +35,13 @@ header.s{box-shadow:0 8px 24px -16px rgba(17,21,24,.35)}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
 .brand img{width:48px;height:auto;mix-blend-mode:multiply}
 .brand b{display:block;font:800 1.5rem/1 var(--hf);font-stretch:75%;letter-spacing:.04em}.brand i{display:block;font:500 .78rem/1.3 "Noto Sans Devanagari",var(--bf);font-style:normal;color:var(--ink2)}
-nav ul{display:flex;gap:22px}nav a{position:relative;text-decoration:none;font-weight:500;font-size:.93rem;padding:8px 0}
+nav ul{display:flex;gap:18px}nav a{white-space:nowrap;position:relative;text-decoration:none;font-weight:500;font-size:.93rem;padding:8px 0}
 nav a::after{content:"";position:absolute;left:0;bottom:2px;height:3px;width:100%;background:var(--y);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
 nav a:hover::after,nav a.on::after{transform:scaleX(1)}
 .hb{display:none;width:48px;height:48px;border:2px solid var(--ink);background:none}
 .hb span{display:block;width:20px;height:2px;background:var(--ink);margin:5px auto}
 .hcta{display:flex;gap:8px}
-@media(max-width:1100px){.hb{display:block}.hcta .sm span{display:none}.hcta .sm{padding:0 12px}
+@media(max-width:1279px){.hb{display:block}.hcta .sm span{display:none}.hcta .sm{padding:0 12px}
 nav{position:absolute;inset:72px 0 auto;background:var(--paper);border-bottom:1px solid var(--line);display:none;padding:10px 20px 20px}
 nav.o{display:block}nav ul{flex-direction:column;gap:0}nav a{display:block;padding:14px 0;border-bottom:1px solid var(--line);font-size:1.05rem}}
 /* hero */
@@ -105,13 +105,23 @@ section{padding:clamp(64px,9vw,128px) 0}
 .gal{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
 .gal figure{margin:0;grid-column:span 6}.gal button{display:block;width:100%;padding:0;border:0;background:var(--steel);cursor:zoom-in;overflow:hidden}
 .gal img{width:100%;aspect-ratio:3/2;object-fit:cover;transition:transform .6s var(--ease)}
-.gal .f img{aspect-ratio:21/9}.gal figcaption{font-size:.84rem;color:var(--ink2);padding-top:6px}
+.gal .f img{aspect-ratio:21/9;object-position:50% 72%}.gal .tp img{object-position:50% 30%}.gal figcaption{font-size:.84rem;color:var(--ink2);padding-top:6px}
 @media(hover:hover){.gal button:hover img{transform:scale(1.04)}}
 @media(min-width:700px){.gal .h{grid-column:span 3}.gal .t{grid-column:span 2}}
 dialog{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100%;height:100%}dialog::backdrop{background:rgba(17,21,24,.92)}
 .lb{display:grid;grid-template-rows:1fr auto;height:100%;padding:16px;color:#fff;gap:10px}.lb img{margin:auto;max-height:calc(100vh - 120px);width:auto;max-width:100%;object-fit:contain}
 .lb div{display:flex;align-items:center;gap:10px;justify-content:center}.lb p{margin-right:auto;font-size:.9rem}
 .lb button{min-width:48px;min-height:48px;background:#fff;border:0;font-weight:700;cursor:pointer}
+/* brands */
+.brands{background:var(--paper)}
+.bg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.bg li{min-width:0;display:grid;place-items:center;aspect-ratio:3/2;background:var(--white);padding:7%}
+.bg img{max-width:78%;max-height:62%;width:auto;height:auto;object-fit:contain}
+.bg .more{background:var(--y);text-align:left;place-items:stretch;padding:0}
+.bg .more a{display:flex;flex-direction:column;justify-content:space-between;gap:8px;height:100%;padding:clamp(12px,2.4vw,26px);text-decoration:none;transition:background .2s,color .2s}
+.bg .more b{font:800 clamp(1.15rem,2.4vw,2rem)/1 var(--hf);font-stretch:70%;text-transform:uppercase}.bg .more span{font-size:.85rem;line-height:1.3}
+@media(hover:hover){.bg .more a:hover{background:var(--ink);color:var(--y)}}
+@media(min-width:760px){.bg{grid-template-columns:repeat(4,minmax(0,1fr))}}
 /* why / industries */
 .why ul,.ind ul{display:grid;gap:0 48px}.why li,.ind li{padding:22px 0 30px;border-top:3px solid var(--ink)}
 .why h3,.ind h3{font-size:clamp(1.9rem,3vw,2.6rem);margin-bottom:10px}.why p,.ind p{color:var(--ink2);max-width:40ch}
@@ -149,7 +159,7 @@ footer h5{font:500 .78rem var(--mf);letter-spacing:.1em;text-transform:uppercase
 <header id="top"><div class="w hd">
 <a class="brand" href="#home" aria-label="SR STEELS home"><img src="logo.png" width="96" height="88" alt="" onerror="this.hidden=true"><span><b>SR STEELS</b><i>एस आर स्टील्स</i></span></a>
 <nav id="nav" aria-label="Main"><ul>
-<li><a href="#home">Home</a></li><li><a href="#about">About Us</a></li><li><a href="#products">Products</a></li><li><a href="#yard">Our Yard</a></li><li><a href="#why">Why Choose SR STEELS</a></li><li><a href="#industries">Industries We Serve</a></li><li><a href="#contact">Contact Us</a></li></ul></nav>
+<li><a href="#home">Home</a></li><li><a href="#about">About Us</a></li><li><a href="#products">Products</a></li><li><a href="#yard">Our Yard</a></li><li><a href="#brands">Brands</a></li><li><a href="#why">Why Choose SR STEELS</a></li><li><a href="#industries">Industries We Serve</a></li><li><a href="#contact">Contact Us</a></li></ul></nav>
 <div class="hcta"><a class="btn b-k sm" href="tel:+919822012502" aria-label="Call SR STEELS"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.6 3.6a1 1 0 0 1-.25 1z"/></svg><span>Call</span></a>
 <a class="btn sm" href="https://wa.me/919822012502?text=Hello%20SR%20STEELS%2C%20I%20would%20like%20to%20enquire%20about%20steel." target="_blank" rel="noopener" aria-label="WhatsApp SR STEELS"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-8.1 14.4L2.5 21.5l4.7-1.3A9.5 9.5 0 1 0 12 2.5Zm4.7 13.4c-.2.6-1.2 1.1-1.7 1.2-.4.1-1 .1-3.4-.9-2.8-1.2-4.5-4.100-4.700-4.300-.1-.2-1.100-1.500-1.100-2.800s.7-2 .9-2.300c.3-.3.600-.3.800-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.400 0 .5l-.4.600c-.1.200-.3.300-.1.600.2.300.8 1.300 1.700 2.100 1.200 1 2.100 1.300 2.400 1.500.3.100.5.100.6-.1l.9-1c.2-.2.4-.2.600-.1l1.900.9c.3.100.5.200.5.300.1.200.1.800-.1 1.400Z"/></svg><span>WhatsApp</span></a></div>
 <button class="hb" id="hb" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
@@ -163,26 +173,28 @@ footer h5{font:500 .78rem var(--mf);letter-spacing:.1em;text-transform:uppercase
 <ul class="tiles" id="tiles" aria-label="Product categories"></ul></div></div></section>
 <div class="hz" aria-hidden="true"></div>
 <div class="facts"><div class="w"><ul>
-<li><b>50+</b><span>years in the industry</span></li><li><b data-n="p">44</b><span>products, each in all sizes</span></li><li><b data-n="c">8</b><span>product categories</span></li><li><b>MH</b><span>supply across Maharashtra</span></li></ul></div></div>
+<li><b>50+</b><span>years in the industry</span></li><li><b data-n="p">42</b><span>products, each in all sizes</span></li><li><b data-n="c">8</b><span>product categories</span></li><li><b>MH</b><span>supply across Maharashtra</span></li></ul></div></div>
 
 <section id="products"><div class="w">
-<div class="sh rv"><h2>Products</h2><p><span data-n="p">44</span> products in <span data-n="c">8</span> categories. Every product is available in all sizes. Add what you need to your enquiry and send it to us.</p></div>
+<div class="sh rv"><h2>Products</h2><p><span data-n="p">42</span> products in <span data-n="c">8</span> categories. Every product is available in all sizes. Add what you need to your enquiry and send it to us.</p></div>
 <div class="chips"><div id="chips" role="group" aria-label="Filter by category"></div></div>
 <div id="groups"></div></div></section>
 
 <section id="about" style="background:var(--white);border-block:1px solid var(--line)"><div class="w ab">
 <div class="rv"><h2 style="font-size:clamp(2.8rem,7vw,6rem);margin-bottom:8px">About Us</h2><p style="font-family:'Noto Sans Devanagari';font-weight:500;color:var(--ink2);margin-bottom:22px">एस आर स्टील्स</p>
 <p>SR STEELS is an iron and steel merchant at Kondhwa Budruk, Pune. We have been in the industry for more than 50 years and supply across Maharashtra.</p>
-<p>The yard stocks <span data-n="p">44</span> products in <span data-n="c">8</span> categories, from sheets, plates and structural sections to bars, pipes, wire, roofing sheets and mesh. Every product is available in all sizes. We also supply fabrication materials and M.S. scrap.</p>
+<p>The yard stocks <span data-n="p">42</span> products in <span data-n="c">8</span> categories, from sheets, plates and structural sections to bars, pipes, wire, roofing sheets and mesh. Every product is available in all sizes. We also supply fabrication materials and M.S. scrap.</p>
 <dl class="dl"><div><dt>Contact person</dt><dd>Fayaz Mundrawala</dd></div><div><dt>Address</dt><dd>Sr. No. 25, Opp. Kumar Palms, Kondhwa Budruk, Pune - 411048</dd></div><div><dt>Open</dt><dd>Monday to Saturday, 10:00 am to 6:00 pm. Sunday closed.</dd></div></dl></div>
 <div class="col rv"><figure class="y"><img src="yard-wide.jpg" width="1600" height="1067" loading="lazy" alt="Long steel sections stacked in the SR STEELS yard under a shed"><figcaption>The yard, seen from the side.</figcaption></figure>
 <figure class="o"><img src="office.jpg" width="1600" height="1067" loading="lazy" alt="The SR STEELS office front, with a weighing scale on the left and steel bars laid out in front"><figcaption>The office, with the weighing scale.</figcaption></figure></div></div></section>
 
 <section class="yard" id="yard"><div class="w"><div class="sh rv"><h2>Our Yard</h2><p>Photos of the SR STEELS yard in Kondhwa Budruk. Tap a photo to see it larger.</p></div><div class="gal" id="gal"></div></div></section>
 
+<section class="brands" id="brands"><div class="w"><div class="sh rv"><h2>Brands We Serve</h2><p>Some of the brands we supply from the yard in Pune.</p></div><ul class="bg rv" aria-label="Brands we serve"><li><img src="brands/nezone.png" width="900" height="300" loading="lazy" alt="Nezone"></li><li><img src="brands/hariom.png" width="512" height="142" loading="lazy" alt="Hariom Pipes, Scaffolding and Coils"></li><li><img src="brands/jsw-steel.png" width="372" height="120" loading="lazy" alt="JSW Steel"></li><li><img src="brands/psp-metals.png" width="508" height="210" loading="lazy" alt="PSP Metals"></li><li><img src="brands/amns-india.png" width="779" height="338" loading="lazy" alt="AM/NS India"></li><li><img src="brands/apl-apollo.png" width="477" height="198" loading="lazy" alt="APL Apollo Steel Pipes"></li><li><img src="brands/trishul.png" width="338" height="218" loading="lazy" alt="Trishul 500 TMX Bars"></li><li class="more"><a href="#enquiry"><b>Another brand?</b><span>Mention it in your enquiry.</span></a></li></ul></div></section>
+
 <section class="why" id="why"><div class="w"><div class="sh rv"><h2>Why Choose SR STEELS</h2></div><ul class="rv">
 <li><span class="mono">01</span><h3>50+ Years in the Industry</h3><p>SR STEELS has been in the iron and steel industry for more than 50 years.</p></li>
-<li><span class="mono">02</span><h3>Full Range in All Sizes</h3><p><span data-n="p">44</span> products in <span data-n="c">8</span> categories, and every one is available in all sizes.</p></li>
+<li><span class="mono">02</span><h3>Full Range in All Sizes</h3><p><span data-n="p">42</span> products in <span data-n="c">8</span> categories, and every one is available in all sizes.</p></li>
 <li><span class="mono">03</span><h3>Supply across Maharashtra</h3><p>We supply from our Pune yard to customers across Maharashtra.</p></li>
 <li><span class="mono">04</span><h3>Speak Directly to Us</h3><p>Call or message the yard and speak to Fayaz Mundrawala directly.</p></li></ul></div></section>
 
@@ -190,7 +202,7 @@ footer h5{font:500 .78rem var(--mf);letter-spacing:.1em;text-transform:uppercase
 <li><h3>Construction</h3><p>See <a href="#products" data-c="2">Flats, Bars &amp; Rods</a> and <a href="#products" data-c="1">Structural Steel</a>.</p></li>
 <li><h3>Fabrication and Engineering Workshops</h3><p>See <a href="#products" data-c="0">Sheets &amp; Plates</a>, <a href="#products" data-c="3">Pipes &amp; Tubes</a> and <a href="#products" data-c="6">Fabrication</a>.</p></li>
 <li><h3>Roofing and Sheds</h3><p>See <a href="#products" data-c="5">Roofing &amp; Coated Steel</a> and <a href="#products" data-c="1">Structural Steel</a>.</p></li>
-<li><h3>Factories</h3><p>Browse <a href="#products" data-c="-1">all <span data-n="p">44</span> products</a>, each in all sizes.</p></li></ul></div></section>
+<li><h3>Factories</h3><p>Browse <a href="#products" data-c="-1">all <span data-n="p">42</span> products</a>, each in all sizes.</p></li></ul></div></section>
 
 <section class="enq" id="enquiry"><div class="w eg"><div class="rv"><h2>Request a Quote</h2><p>Tell us what you need and the quantity. Send it on WhatsApp or by email and we will get back to you. Products you add above appear in the form automatically.</p></div>
 <form id="f" novalidate class="rv" aria-label="Enquiry form">
@@ -216,7 +228,7 @@ footer h5{font:500 .78rem var(--mf);letter-spacing:.1em;text-transform:uppercase
 
 <footer><div class="w"><div class="fg">
 <div><div class="fb"><span><img src="logo.png" width="96" height="88" alt="" onerror="this.hidden=true"></span><b>SR STEELS</b></div><p style="margin-top:14px">Iron &amp; Steel Merchant. Supplies across Maharashtra.</p><p style="margin-top:10px;color:#fff;font-weight:600">GST No.: 27AALFS4798Q1ZX</p></div>
-<div><h5>Quick Links</h5><ul><li><a href="#home">Home</a></li><li><a href="#about">About Us</a></li><li><a href="#products">Products</a></li><li><a href="#yard">Our Yard</a></li><li><a href="#why">Why Choose SR STEELS</a></li><li><a href="#industries">Industries We Serve</a></li><li><a href="#contact">Contact Us</a></li></ul></div>
+<div><h5>Quick Links</h5><ul><li><a href="#home">Home</a></li><li><a href="#about">About Us</a></li><li><a href="#products">Products</a></li><li><a href="#yard">Our Yard</a></li><li><a href="#brands">Brands</a></li><li><a href="#why">Why Choose SR STEELS</a></li><li><a href="#industries">Industries We Serve</a></li><li><a href="#contact">Contact Us</a></li></ul></div>
 <div><h5>Visit or Call</h5><p>Sr. No. 25, Opp. Kumar Palms,<br>Kondhwa Budruk, Pune - 411048</p><p><a href="tel:+919822012502">+91 98220 12502</a><br><a href="tel:+918806697771">+91 88066 97771</a><br><a href="mailto:srsteelpune@gmail.com">srsteelpune@gmail.com</a></p><p>Monday to Saturday, 10:00 am to 6:00 pm. Sunday closed.</p></div></div>
 <div class="fo"><p>&copy; SR STEELS. www.srsteelsgroup.com</p>
 <div class="cr"><img src="foodbiz-logo.png" width="480" height="415" loading="lazy" alt="FoodBiz Digital" onerror="this.hidden=true"><span>Website by FoodBiz Digital &middot; Enquiries: <a href="tel:+919309288663">9309288663</a></span><a class="btn sm" style="color:#fff;border-color:#fff" target="_blank" rel="noopener" href="https://wa.me/919309288663?text=Hello%20FoodBiz%20Digital%2C%20I%20saw%20the%20SR%20STEELS%20website%20and%20would%20like%20to%20enquire%20about%20a%20website.">WhatsApp FoodBiz Digital</a></div></div></div></footer>
@@ -228,14 +240,14 @@ footer h5{font:500 .78rem var(--mf);letter-spacing:.1em;text-transform:uppercase
 <script>
 const CATS=[
 ["MS Sheets & Steel Plates",[["HR Sheets (Hot Rolled Sheets)","hr-sheets"],["CR Sheets (Cold Rolled Sheets)","cr-sheets"],["CRCA Sheets","crca-sheets"],["HRPO Sheets","hrpo-sheets"],["MS Sheets","ms-sheets"],["MS Plates","ms-plates"],["Chequered Plates","ms-chequered-plates"]]],
-["Structural Steel Products",[["MS Angles – Equal","ms-angles"],["MS Angles – Unequal"],["MS Channels (ISMC)","ms-channels"],["MS Beams (ISMB)"],["I Beams","ms-h-beams-i-beams"],["H Beams","ms-h-beams-i-beams"],["MS T Sections","ms-t-sections"],["MS Z Sections","ms-z-sections"],["MS C Sections","ms-c-sections"]]],
+["Structural Steel Products",[["MS Angles – Equal","ms-angles"],["MS Channels (ISMC)","ms-channels"],["I Beams","ms-h-beams-i-beams"],["H Beams","ms-h-beams-i-beams"],["MS T Sections","ms-t-sections"],["MS Z Sections","ms-z-sections"],["MS C Sections","ms-c-sections"]]],
 ["MS Flats, Bars & Rods",[["MS Flats","ms-flats"],["MS Round Bars","ms-round-bars"],["MS Square Bars","ms-square-bars"],["MS Black Bars","ms-black-bars"],["MS T Bars","ms-t-bars"],["Wire Rods","wire-rods"],["TMT Bars","tmt-bars"],["MS Strips","ms-strips"]]],
 ["Pipes & Tubes",[["MS Round Pipes","ms-round-pipes"],["MS Square Pipes","ms-square-pipes"],["MS Rectangular Pipes","ms-rectangular-pipes"],["ERW Pipes","erw-pipes"],["CRCA Pipes","crca-pipes"],["Black Steel Pipes","black-steel-pipes"],["Scaffolding Pipes","scaffolding-pipes"],["Coil Pipes","coil-pipes"],["Hollow Sections – Square","hollow-sections-square"],["Hollow Sections – Rectangular","hollow-sections-rectangular"]]],
 ["Wire Products",[["Binding Wires","binding-wire"],["MS Wires","ms-wires"],["Welded Wire Mesh","welded-wire-mesh"]]],
 ["Roofing & Coated Steel",[["PPGI Sheets","ppgi-sheets"],["Colour-Coated Roofing Sheets","colour-coated-profile-sheets"],["PPGL Sheets","ppgl-sheets"]]],
 ["Industrial & Fabrication Products",[["MS Fabrication Sections","ms-fabrication-sections"],["Steel Structures","steel-structures"]]],
 ["Fencing & Mesh Products",[["Chain-Link Mesh","chain-link-mesh"],["MS Mesh","ms-mesh"]]]];
-const COVER=[5,0,0,0,2,0,0,0],GAL=[["yard-hero",2400,1600,"f","Front view of the SR STEELS yard with steel racks under the sheds","The yard, front view."],["yard-wide",1600,1067,"h","Angled view of the yard with long steel stock","Long stock in the yard."],["stock-sections-yard",1600,1067,"h","Long steel sections laid out in rows in the yard","Long steel sections laid out in rows."],["stock-channels",1080,608,"t","Close view of steel channels","Channels."],["stock-beams",1080,614,"t","Stacked steel beams","Stacked beams."],["stock-tmt-bars",1080,606,"t","A bundle of ribbed bars","Ribbed bars."],["stock-pipe-racks",1600,1067,"t","Racks of pipes under the shed","Racks of pipes."],["stock-pipes-stacked",1600,1067,"t","A tall stack of pipes seen end-on","Pipes seen end-on."],["loading-by-hand",1079,607,"t","Two workers carrying long steel","Carrying long steel."],["loading-truck",1079,603,"h","Steel being loaded onto a truck","Loading a truck."],["loading-truck-side",1080,604,"h","Side view of a truck being loaded","Truck, side view."]];
+const COVER=[5,0,0,0,2,0,0,0],GAL=[["yard-shed-rows",2000,1031,"f","Long steel angles, flats and bars stacked in rows under the sheds of the SR STEELS yard","Steel stacked in rows under the yard sheds."],["yard-pipes-bars",2000,941,"h","Square and round pipes standing in stacks at the back of the shed, with bundles of bars and flats in front","Pipe stacks, with bars and flats in front."],["pipe-racks-hall",1600,720,"h","Steel racks inside the covered hall holding pipes and hollow sections sorted by size","Racks of pipes and hollow sections in the hall."],["pipes-rack-closeup",846,1128,"t tp","Square and round pipes stored on a rack, seen close up","Pipes on the rack, close up."],["truck-unloading",1079,603,"t","Two workers handling long steel next to a truck in the yard","Handling long steel beside a truck."],["channels-closeup",1080,608,"t","Steel channels stacked in rows","Steel channels."]];;
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],esc=s=>s.replace(/&/g,"&amp;"),pad=n=>String(n).padStart(2,"0");
 const P=CATS.reduce((a,c)=>a+c[1].length,0);
 $$("[data-n=p]").forEach(e=>e.textContent=P);$$("[data-n=c]").forEach(e=>e.textContent=CATS.length);
